@@ -1,0 +1,460 @@
+date,description,amount
+2025-05-01 09:56:00,Uber - Traslado reunión,-8971.0
+2025-05-01 18:46:00,Pago factura F-2876 - Eduardo,556173.0
+2025-05-03 08:42:00,Mercado Pago - Cliente Ortiz,1073159.0
+2025-05-03 20:03:00,Pago factura F-2796 - Guzmán,1234973.0
+2025-05-05 08:02:00,Comisión mantención cuenta corriente,-12500.0
+2025-05-05 12:18:00,Restaurante Cristhian - Reunión cliente,-145226.0
+2025-05-05 14:08:00,Café Altura - Coffee meeting,-17320.0
+2025-05-05 14:11:00,Google Ads - Campaña Lead Gen LATAM,-313063.0
+2025-05-05 18:41:00,Uber Eats - Almuerzo equipo,-40937.0
+2025-05-06 09:38:00,Aguas Andinas - Cuenta de agua,-19122.0
+2025-05-06 15:24:00,Transferencia recibida - Nadia SpA,2607130.0
+2025-05-06 16:49:00,Remuneración mensual - Juan Eduardo Retamales Vargas,-1798262.0
+2025-05-07 08:37:00,Servicios legales - Estudio Holding,-388242.0
+2025-05-07 11:32:00,Stripe Payout - Customer Subscription,1513184.0
+2025-05-07 12:02:00,Uber - Traslado reunión,-16643.0
+2025-05-07 14:42:00,Copec - Combustible,-51632.0
+2025-05-07 18:15:00,Café Altura - Coffee meeting,-22383.0
+2025-05-07 20:21:00,Mercado Pago - Cliente Acuña,591030.0
+2025-05-08 20:30:00,Figma - Plan Professional,-35000.0
+2025-05-09 09:49:00,Uber - Traslado reunión,-9879.0
+2025-05-09 18:31:00,GitHub Team - Suscripción,-24000.0
+2025-05-09 19:59:00,Mercado Pago - Cliente Laboratorio,942670.0
+2025-05-10 16:19:00,Cabify - Traslado aeropuerto,-28554.0
+2025-05-11 08:37:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-05-12 14:26:00,OpenAI API - Consumo mensual,-192027.0
+2025-05-12 17:16:00,Mercado Pago - Cliente Rodrigo,368585.0
+2025-05-13 12:29:00,"Mercado Pago - Cliente Morales,",449032.0
+2025-05-13 14:38:00,Pago factura F-8668 - Araya,1605092.0
+2025-05-13 16:53:00,Copec - Combustible,-52073.0
+2025-05-14 13:46:00,Uber - Traslado reunión,-5963.0
+2025-05-15 08:46:00,Remuneración mensual - Ricardo Pablo Vásquez Valenzuela,-1895624.0
+2025-05-15 13:19:00,Uber - Traslado reunión,-15524.0
+2025-05-15 16:45:00,Café Altura - Coffee meeting,-10585.0
+2025-05-15 17:17:00,Stripe Payout - Customer Subscription,1272381.0
+2025-05-16 16:58:00,Enel - Cuenta de luz oficina,-67758.0
+2025-05-17 15:50:00,LATAM Airlines - Vuelo Santiago-Bogotá,-382688.0
+2025-05-19 16:20:00,Uber Eats - Almuerzo equipo,-64442.0
+2025-05-19 17:41:00,PC Factory - Compra insumos oficina,-93343.0
+2025-05-20 17:06:00,Uber Eats - Almuerzo equipo,-25559.0
+2025-05-21 08:14:00,Slack - Plan Pro,-32000.0
+2025-05-21 09:01:00,Stripe Payout - Customer Subscription,2052001.0
+2025-05-21 13:28:00,Google Workspace - Suscripción,-45000.0
+2025-05-21 15:09:00,"Pago factura F-5339 - Gutiérrez,",1154568.0
+2025-05-21 17:12:00,Comisión transferencia internacional,-15338.0
+2025-05-21 17:21:00,Booking.com - Hotel viaje negocios,-254018.0
+2025-05-22 09:56:00,Uber Eats - Almuerzo equipo,-42963.0
+2025-05-22 19:57:00,Stripe Payout - Customer Subscription,850655.0
+2025-05-23 08:57:00,Comisión transferencia internacional,-10935.0
+2025-05-23 09:24:00,Uber - Traslado reunión,-6649.0
+2025-05-23 16:29:00,F29 - Pago IVA mensual SII,-1053082.0
+2025-05-24 13:51:00,Google Ads - Campaña Lead Gen LATAM,-141821.0
+2025-05-24 16:27:00,Reembolso cliente - Rodrigo,245416.0
+2025-05-24 17:27:00,Pago factura F-7543 - Luz,1113337.0
+2025-05-25 08:14:00,"Transferencia recibida - Ormeño, SpA",665472.0
+2025-05-25 11:53:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-05-25 19:44:00,Vercel Pro - Hosting,-19000.0
+2025-05-26 15:18:00,Honorarios contador - Lobos Auditores,-444856.0
+2025-05-26 15:42:00,PPM - Pago provisional mensual,-271292.0
+2025-05-27 12:02:00,Restaurante Nancy - Reunión cliente,-130628.0
+2025-05-27 16:45:00,Uber Eats - Almuerzo equipo,-34465.0
+2025-05-28 11:10:00,Meta Ads - Facebook/Instagram,-358646.0
+2025-05-28 12:32:00,Restaurante Irene - Reunión cliente,-137812.0
+2025-05-28 16:06:00,Meta Ads - Facebook/Instagram,-218508.0
+2025-05-28 18:19:00,Remuneración mensual - Armando Naranjo-Casanova,-2660205.0
+2025-05-29 08:10:00,LinkedIn Ads - Lead generation,-296991.0
+2025-05-29 17:15:00,Movistar - Internet fibra empresarial,-55000.0
+2025-05-29 19:57:00,Café Altura - Coffee meeting,-9204.0
+2025-05-30 11:55:00,Uber - Traslado reunión,-14618.0
+2025-05-30 13:50:00,Uber - Traslado reunión,-6921.0
+2025-05-30 13:56:00,Remuneración mensual - Sofía María Mansilla Rojas,-1231163.0
+2025-05-30 13:56:00,Uber Eats - Almuerzo equipo,-40912.0
+2025-05-30 14:05:00,Mercado Pago - Cliente Laboratorio,432674.0
+2025-05-30 17:56:00,Transferencia recibida - Arriagada SpA,2711708.0
+2025-05-31 09:05:00,Arriendo oficina Las Condes,-850000.0
+2025-05-31 16:10:00,AWS - Cargo mensual cuenta data-pipeline,-338340.0
+2025-05-31 18:58:00,Cabify - Traslado aeropuerto,-21920.0
+2025-06-01 09:18:00,Google Workspace - Suscripción,-45000.0
+2025-06-01 09:41:00,Mercado Pago - Cliente Compañía,297770.0
+2025-06-01 17:18:00,Google Ads - Campaña Black Friday,-156932.0
+2025-06-01 19:09:00,Copec - Combustible,-62313.0
+2025-06-02 08:35:00,Google Ads - Campaña Lead Gen LATAM,-165570.0
+2025-06-02 11:18:00,Aguas Andinas - Cuenta de agua,-24579.0
+2025-06-02 12:55:00,Meta Ads - Facebook/Instagram,-143465.0
+2025-06-02 13:50:00,Comisión mantención cuenta corriente,-12500.0
+2025-06-02 14:47:00,Uber Eats - Almuerzo equipo,-29827.0
+2025-06-03 11:07:00,LinkedIn Ads - Lead generation,-311351.0
+2025-06-03 11:40:00,LATAM Airlines - Vuelo Santiago-Ciudad de México,-190770.0
+2025-06-03 14:26:00,Stripe Payout - Customer Subscription,905852.0
+2025-06-04 20:13:00,Servicios legales - Estudio Comercial,-827262.0
+2025-06-04 20:25:00,Café Altura - Coffee meeting,-12038.0
+2025-06-05 12:52:00,Uber Eats - Almuerzo equipo,-38489.0
+2025-06-05 15:59:00,Uber - Traslado reunión,-13244.0
+2025-06-06 15:13:00,Arriendo oficina Las Condes,-850000.0
+2025-06-07 08:39:00,Transferencia recibida - Hernán SpA,2173647.0
+2025-06-08 16:26:00,Comisión transferencia internacional,-15606.0
+2025-06-08 20:26:00,Uber - Traslado reunión,-12219.0
+2025-06-09 13:39:00,Copec - Combustible,-49085.0
+2025-06-09 15:04:00,Stripe Payout - Customer Subscription,1343506.0
+2025-06-09 15:16:00,F29 - Pago IVA mensual SII,-795862.0
+2025-06-09 17:51:00,Remuneración mensual - Carlos Zúñiga Soto,-2744758.0
+2025-06-10 11:23:00,OpenAI API - Consumo mensual,-221547.0
+2025-06-10 11:24:00,Reembolso cliente - Chávez,203346.0
+2025-06-10 17:43:00,Pago factura F-7149 - Comercial,1228937.0
+2025-06-11 09:47:00,GitHub Team - Suscripción,-24000.0
+2025-06-11 18:06:00,Restaurante Corporación - Reunión cliente,-100127.0
+2025-06-12 11:41:00,Transferencia recibida - Marcela SpA,2874029.0
+2025-06-12 12:48:00,Mercado Pago - Cliente Industrias,458451.0
+2025-06-12 15:35:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-06-13 13:13:00,Mercado Pago - Cliente Camila,514344.0
+2025-06-13 17:43:00,Comisión transferencia internacional,-18557.0
+2025-06-13 20:35:00,Restaurante Arenas - Reunión cliente,-83909.0
+2025-06-14 15:01:00,Mercado Pago - Cliente Nicolás,1048480.0
+2025-06-14 15:35:00,Vercel Pro - Hosting,-19000.0
+2025-06-15 13:37:00,PPM - Pago provisional mensual,-211595.0
+2025-06-15 17:39:00,Remuneración mensual - María Castillo,-1590182.0
+2025-06-16 11:29:00,Uber - Traslado reunión,-15769.0
+2025-06-16 12:46:00,Figma - Plan Professional,-35000.0
+2025-06-17 12:52:00,Uber - Traslado reunión,-17112.0
+2025-06-17 13:39:00,Café Altura - Coffee meeting,-8867.0
+2025-06-18 09:08:00,Stripe Payout - Customer Subscription,2000913.0
+2025-06-18 09:10:00,Enel - Cuenta de luz oficina,-78193.0
+2025-06-18 10:59:00,Café Altura - Coffee meeting,-11257.0
+2025-06-18 14:05:00,Uber - Traslado reunión,-11936.0
+2025-06-19 11:29:00,Transferencia recibida - Espinoza SpA,2018119.0
+2025-06-19 12:20:00,Remuneración mensual - Víctor Héctor Allende Bravo,-2521175.0
+2025-06-19 12:44:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-06-19 13:55:00,Cabify - Traslado aeropuerto,-23553.0
+2025-06-19 14:40:00,Restaurante Holding - Reunión cliente,-69501.0
+2025-06-19 18:43:00,Meta Ads - Facebook/Instagram,-232607.0
+2025-06-20 19:52:00,Uber Eats - Almuerzo equipo,-72558.0
+2025-06-21 13:00:00,Pago factura F-7882 - Rodríguez,1745103.0
+2025-06-21 17:51:00,Café Altura - Coffee meeting,-8462.0
+2025-06-22 15:55:00,Uber - Traslado reunión,-12329.0
+2025-06-22 17:37:00,Uber Eats - Almuerzo equipo,-30480.0
+2025-06-22 20:52:00,Cabify - Traslado aeropuerto,-20880.0
+2025-06-23 12:35:00,AWS - Cargo mensual cuenta data-pipeline,-391277.0
+2025-06-23 14:17:00,Uber Eats - Almuerzo equipo,-66321.0
+2025-06-23 15:17:00,Slack - Plan Pro,-32000.0
+2025-06-24 19:07:00,Pago factura F-3683 - Herrera,435950.0
+2025-06-25 10:30:00,Uber Eats - Almuerzo equipo,-27414.0
+2025-06-25 16:24:00,Uber - Traslado reunión,-8988.0
+2025-06-25 18:45:00,Booking.com - Hotel viaje negocios,-374368.0
+2025-06-26 17:50:00,Pago factura F-1672 - Soto,496539.0
+2025-06-27 14:16:00,"Mercado Pago - Cliente Burgos,",299481.0
+2025-06-27 14:24:00,Stripe Payout - Customer Subscription,810023.0
+2025-06-27 15:45:00,Remuneración mensual - José Norman Contreras Reyes,-2216936.0
+2025-06-27 18:15:00,Pago factura F-2669 - Alondra,1527739.0
+2025-06-28 16:24:00,PC Factory - Compra insumos oficina,-157556.0
+2025-06-29 10:55:00,Uber - Traslado reunión,-11361.0
+2025-06-30 10:39:00,Mercado Pago - Cliente Damaris,786172.0
+2025-06-30 12:50:00,Movistar - Internet fibra empresarial,-55000.0
+2025-06-30 15:19:00,Honorarios contador - Club Auditores,-406626.0
+2025-07-01 12:34:00,Mercado Pago - Cliente Holding,805332.0
+2025-07-01 17:55:00,Stripe Payout - Customer Subscription,2118760.0
+2025-07-02 10:47:00,Arriendo oficina Las Condes,-850000.0
+2025-07-02 18:05:00,Uber Eats - Almuerzo equipo,-70266.0
+2025-07-03 09:27:00,Google Ads - Campaña Retargeting,-152841.0
+2025-07-03 15:28:00,Uber - Traslado reunión,-6538.0
+2025-07-04 11:27:00,Café Altura - Coffee meeting,-14987.0
+2025-07-04 16:43:00,Cabify - Traslado aeropuerto,-13516.0
+2025-07-04 19:54:00,Reembolso cliente - Club,229726.0
+2025-07-05 10:04:00,LATAM Airlines - Vuelo Santiago-Bogotá,-247963.0
+2025-07-05 10:34:00,Remuneración mensual - Ronny Rebolledo,-2573450.0
+2025-07-05 20:36:00,Remuneración mensual - María López Castillo,-1589710.0
+2025-07-06 08:15:00,Uber - Traslado reunión,-11311.0
+2025-07-07 14:26:00,Aguas Andinas - Cuenta de agua,-28446.0
+2025-07-08 12:51:00,Comisión transferencia internacional,-12361.0
+2025-07-08 14:21:00,Figma - Plan Professional,-35000.0
+2025-07-08 17:51:00,Stripe Payout - Customer Subscription,1226066.0
+2025-07-09 11:11:00,Café Altura - Coffee meeting,-9645.0
+2025-07-09 15:57:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-07-10 13:07:00,Uber Eats - Almuerzo equipo,-70850.0
+2025-07-10 14:26:00,Uber - Traslado reunión,-9534.0
+2025-07-10 15:28:00,Uber - Traslado reunión,-11349.0
+2025-07-10 18:26:00,Transferencia recibida - Baeza SpA,1260911.0
+2025-07-10 19:55:00,"Mercado Pago - Cliente Escobar,",383719.0
+2025-07-11 09:37:00,Cabify - Traslado aeropuerto,-32085.0
+2025-07-11 10:51:00,Restaurante Industrias - Reunión cliente,-47816.0
+2025-07-11 17:09:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-07-11 18:16:00,OpenAI API - Consumo mensual,-133133.0
+2025-07-11 19:26:00,Mercado Pago - Cliente Comercial,1082638.0
+2025-07-11 20:36:00,Movistar - Internet fibra empresarial,-55000.0
+2025-07-12 09:48:00,LinkedIn Ads - Lead generation,-293713.0
+2025-07-12 12:11:00,PC Factory - Compra insumos oficina,-82998.0
+2025-07-12 16:32:00,"Mercado Pago - Cliente Lara,",1169015.0
+2025-07-12 20:50:00,Remuneración mensual - Pía Fernández,-1410885.0
+2025-07-14 09:50:00,GitHub Team - Suscripción,-24000.0
+2025-07-14 12:13:00,Uber Eats - Almuerzo equipo,-61425.0
+2025-07-15 08:37:00,Stripe Payout - Customer Subscription,2346367.0
+2025-07-15 11:54:00,"Pago factura F-6942 - Aravena,",1662375.0
+2025-07-15 20:18:00,F29 - Pago IVA mensual SII,-1188330.0
+2025-07-16 09:06:00,Transferencia recibida - Soraya SpA,1634109.0
+2025-07-17 10:03:00,Uber - Traslado reunión,-12668.0
+2025-07-17 11:09:00,Meta Ads - Facebook/Instagram,-120044.0
+2025-07-17 16:12:00,Café Altura - Coffee meeting,-18132.0
+2025-07-18 19:14:00,Uber Eats - Almuerzo equipo,-32751.0
+2025-07-18 19:20:00,Slack - Plan Pro,-32000.0
+2025-07-19 14:45:00,Restaurante Industrias - Reunión cliente,-122727.0
+2025-07-19 16:35:00,Google Ads - Campaña Q3 Brand,-320293.0
+2025-07-19 18:25:00,Enel - Cuenta de luz oficina,-112842.0
+2025-07-20 08:00:00,Uber Eats - Almuerzo equipo,-38231.0
+2025-07-20 10:38:00,Booking.com - Hotel viaje negocios,-347862.0
+2025-07-21 13:03:00,Pago factura F-7523 - San,1728615.0
+2025-07-21 15:29:00,Uber - Traslado reunión,-17342.0
+2025-07-22 18:37:00,Uber Eats - Almuerzo equipo,-31653.0
+2025-07-22 19:15:00,Comisión transferencia internacional,-15279.0
+2025-07-22 19:44:00,Pago factura F-9850 - Proyectos,1316891.0
+2025-07-22 20:27:00,Meta Ads - Facebook/Instagram,-192543.0
+2025-07-23 09:19:00,Copec - Combustible,-38869.0
+2025-07-23 20:19:00,Servicios legales - Estudio Fernández,-382837.0
+2025-07-24 08:27:00,Restaurante Soto - Reunión cliente,-98605.0
+2025-07-24 13:14:00,Café Altura - Coffee meeting,-21928.0
+2025-07-25 13:32:00,AWS - Cargo mensual cuenta staging-eu,-294299.0
+2025-07-25 17:39:00,Honorarios contador - Proyectos Auditores,-439161.0
+2025-07-25 17:51:00,Comisión mantención cuenta corriente,-12500.0
+2025-07-25 19:49:00,Stripe Payout - Customer Subscription,1325186.0
+2025-07-26 17:08:00,PPM - Pago provisional mensual,-343378.0
+2025-07-26 18:33:00,Vercel Pro - Hosting,-19000.0
+2025-07-26 19:57:00,Uber - Traslado reunión,-11983.0
+2025-07-27 15:05:00,Pago factura F-4475 - Andrés,1501512.0
+2025-07-27 15:39:00,Pago factura F-7686 - Holding,704178.0
+2025-07-27 18:23:00,Mercado Pago - Cliente Holding,273773.0
+2025-07-27 19:43:00,Copec - Combustible,-55103.0
+2025-07-28 09:39:00,Uber - Traslado reunión,-5536.0
+2025-07-28 11:21:00,Remuneración mensual - Robert Miguel Rivera Rebolledo,-1545522.0
+2025-07-28 14:27:00,Google Workspace - Suscripción,-45000.0
+2025-07-29 16:20:00,Transferencia recibida - Cecilia SpA,2773469.0
+2025-07-31 11:55:00,Mercado Pago - Cliente Salas,1001148.0
+2025-08-01 18:32:00,"Mercado Pago - Cliente Cifuentes,",657777.0
+2025-08-02 09:33:00,"Honorarios contador - Guajardo, Auditores",-443750.0
+2025-08-02 18:24:00,"Transferencia recibida - Morales, SpA",2471300.0
+2025-08-02 20:41:00,Pago factura F-4131 - Osses,1612118.0
+2025-08-03 13:59:00,Comisión transferencia internacional,-24263.0
+2025-08-03 16:34:00,Mercado Pago - Cliente Proyectos,1079665.0
+2025-08-04 08:18:00,Uber Eats - Almuerzo equipo,-39875.0
+2025-08-04 11:50:00,Google Ads - Campaña Black Friday,-303152.0
+2025-08-04 13:15:00,Uber Eats - Almuerzo equipo,-55899.0
+2025-08-04 14:37:00,Uber - Traslado reunión,-8972.0
+2025-08-06 15:26:00,Uber Eats - Almuerzo equipo,-66317.0
+2025-08-06 16:18:00,Remuneración mensual - Christian Canales Navarro,-2792157.0
+2025-08-07 08:20:00,Pago factura F-6080 - Peña,1062760.0
+2025-08-07 11:17:00,PC Factory - Compra insumos oficina,-120732.0
+2025-08-08 11:03:00,F29 - Pago IVA mensual SII,-1005668.0
+2025-08-08 14:40:00,Mercado Pago - Cliente Beatriz,816902.0
+2025-08-09 11:07:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-08-10 15:38:00,Remuneración mensual - Manuel Sebastián Aguayo Núñez,-2257471.0
+2025-08-10 19:58:00,GitHub Team - Suscripción,-24000.0
+2025-08-11 10:25:00,Uber - Traslado reunión,-17073.0
+2025-08-11 12:07:00,Pago factura F-7029 - San,1652492.0
+2025-08-11 18:04:00,Meta Ads - Facebook/Instagram,-111388.0
+2025-08-11 19:20:00,Uber Eats - Almuerzo equipo,-61400.0
+2025-08-11 19:30:00,PPM - Pago provisional mensual,-200040.0
+2025-08-12 11:46:00,Transferencia recibida - Nicole SpA,610839.0
+2025-08-13 13:11:00,Pago factura F-9129 - Johana,1694035.0
+2025-08-13 13:32:00,Arriendo oficina Las Condes,-850000.0
+2025-08-13 13:50:00,Uber - Traslado reunión,-17664.0
+2025-08-13 16:29:00,Restaurante Campos - Reunión cliente,-57157.0
+2025-08-14 11:30:00,AWS - Cargo mensual cuenta prod-main,-1850000
+2025-08-14 17:40:00,Uber Eats - Almuerzo equipo,-71018.0
+2025-08-15 08:08:00,AWS - Cargo mensual cuenta prod-main,-342741.0
+2025-08-15 10:57:00,Figma - Plan Professional,-35000.0
+2025-08-15 20:35:00,Café Altura - Coffee meeting,-14182.0
+2025-08-16 16:29:00,Restaurante Compañía - Reunión cliente,-148021.0
+2025-08-16 17:56:00,Café Altura - Coffee meeting,-8809.0
+2025-08-17 11:35:00,Copec - Combustible,-56173.0
+2025-08-17 13:15:00,Stripe Payout - Customer Subscription,847919.0
+2025-08-17 14:32:00,Uber - Traslado reunión,-7187.0
+2025-08-17 18:10:00,Aguas Andinas - Cuenta de agua,-25469.0
+2025-08-17 18:46:00,Uber - Traslado reunión,-10986.0
+2025-08-18 13:52:00,"Transferencia recibida - Hernández, SpA",2079340.0
+2025-08-18 15:45:00,Uber - Traslado reunión,-15682.0
+2025-08-18 16:18:00,OpenAI API - Consumo mensual,-200622.0
+2025-08-19 08:38:00,Vercel Pro - Hosting,-19000.0
+2025-08-19 13:29:00,Google Ads - Campaña Q3 Brand,-249923.0
+2025-08-19 16:12:00,Café Altura - Coffee meeting,-14409.0
+2025-08-20 13:15:00,Mercado Pago - Cliente Grupo,1175922.0
+2025-08-20 16:27:00,Mercado Pago - Cliente Holding,365756.0
+2025-08-21 08:58:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-08-23 09:12:00,Cabify - Traslado aeropuerto,-25169.0
+2025-08-23 11:22:00,Servicios legales - Estudio Dominique,-463917.0
+2025-08-23 11:26:00,Cabify - Traslado aeropuerto,-15483.0
+2025-08-23 19:30:00,Meta Ads - Facebook/Instagram,-179694.0
+2025-08-23 19:31:00,LATAM Airlines - Vuelo Santiago-Madrid,-391470.0
+2025-08-24 13:39:00,Remuneración mensual - Alan González Ávalos,-1915407.0
+2025-08-25 09:36:00,Google Workspace - Suscripción,-45000.0
+2025-08-25 16:40:00,LinkedIn Ads - Lead generation,-299253.0
+2025-08-26 09:46:00,Remuneración mensual - Gloria Gatica Meza,-2030841.0
+2025-08-26 10:04:00,Pago factura F-8498 - Cisternas,461329.0
+2025-08-26 15:33:00,Uber - Traslado reunión,-14133.0
+2025-08-26 19:17:00,Booking.com - Hotel viaje negocios,-362762.0
+2025-08-26 20:43:00,Uber Eats - Almuerzo equipo,-53977.0
+2025-08-27 15:44:00,Stripe Payout - Customer Subscription,1846092.0
+2025-08-27 16:17:00,Comisión transferencia internacional,-12031.0
+2025-08-28 08:05:00,Movistar - Internet fibra empresarial,-55000.0
+2025-08-29 09:01:00,Mercado Pago - Cliente Corporación,1143215.0
+2025-08-29 10:52:00,Restaurante Comercial - Reunión cliente,-174963.0
+2025-08-29 12:46:00,Café Altura - Coffee meeting,-14895.0
+2025-08-30 09:53:00,Stripe Payout - Customer Subscription,1287695.0
+2025-08-30 10:26:00,Reembolso cliente - Sepúlveda,340420.0
+2025-08-30 16:07:00,Slack - Plan Pro,-32000.0
+2025-08-31 10:29:00,Copec - Combustible,-46305.0
+2025-08-31 11:52:00,Stripe Payout - Customer Subscription,890537.0
+2025-08-31 16:17:00,Enel - Cuenta de luz oficina,-75797.0
+2025-08-31 18:50:00,Uber - Traslado reunión,-10907.0
+2025-08-31 20:51:00,Comisión mantención cuenta corriente,-12500.0
+2025-09-01 16:52:00,Restaurante Grupo - Reunión cliente,-176960.0
+2025-09-02 14:50:00,Stripe Payout - Customer Subscription,815754.0
+2025-09-02 15:38:00,Google Workspace - Suscripción,-45000.0
+2025-09-03 10:27:00,Copec - Combustible,-38067.0
+2025-09-03 12:09:00,Cabify - Traslado aeropuerto,-28401.0
+2025-09-03 13:25:00,Café Altura - Coffee meeting,-20719.0
+2025-09-03 14:42:00,"Mercado Pago - Cliente Herrera,",557422.0
+2025-09-04 09:00:00,Copec - Combustible,-44500.0
+2025-09-04 15:19:00,Mercado Pago - Cliente Manuel,856776.0
+2025-09-05 14:15:00,Meta Ads - Facebook/Instagram,-251613.0
+2025-09-06 13:54:00,Pago factura F-9525 - Toro,1403685.0
+2025-09-06 20:08:00,Remuneración mensual - Amalia Martina Vargas Álvarez,-1659345.0
+2025-09-07 15:20:00,PPM - Pago provisional mensual,-369456.0
+2025-09-07 19:07:00,Servicios legales - Estudio Compañía,-400730.0
+2025-09-08 08:16:00,Mercado Pago - Cliente Myriam,1156333.0
+2025-09-08 09:21:00,Uber - Traslado reunión,-5819.0
+2025-09-08 11:39:00,Café Altura - Coffee meeting,-16390.0
+2025-09-08 11:57:00,Uber - Traslado reunión,-16909.0
+2025-09-09 12:17:00,Booking.com - Hotel viaje negocios,-164070.0
+2025-09-09 16:36:00,Uber - Traslado reunión,-13740.0
+2025-09-10 12:23:00,Aguas Andinas - Cuenta de agua,-27082.0
+2025-09-10 13:39:00,Transferencia recibida - Camila SpA,882964.0
+2025-09-10 14:11:00,Google Ads - Campaña Lead Gen LATAM,-266973.0
+2025-09-10 15:43:00,Arriendo oficina Las Condes,-850000.0
+2025-09-10 17:46:00,Mercado Pago - Cliente Compañía,309018.0
+2025-09-11 10:46:00,Mercado Pago - Cliente Ignacio,263380.0
+2025-09-11 20:18:00,Mercado Pago - Cliente Gajardo,739517.0
+2025-09-12 10:17:00,AWS - Cargo mensual cuenta data-pipeline,-239403.0
+2025-09-12 16:05:00,PC Factory - Compra insumos oficina,-31992.0
+2025-09-12 18:42:00,OpenAI API - Consumo mensual,-164256.0
+2025-09-13 12:52:00,Pago factura F-1049 - Holding,502241.0
+2025-09-13 13:07:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-09-13 13:53:00,Comisión transferencia internacional,-13527.0
+2025-09-14 10:53:00,Uber Eats - Almuerzo equipo,-70860.0
+2025-09-14 12:30:00,Comisión mantención cuenta corriente,-12500.0
+2025-09-14 15:36:00,Pago factura F-1945 - Clara,1412592.0
+2025-09-14 17:49:00,Vercel Pro - Hosting,-19000.0
+2025-09-14 18:50:00,Uber - Traslado reunión,-11248.0
+2025-09-15 13:03:00,Restaurante Oscar - Reunión cliente,-74527.0
+2025-09-15 15:14:00,Uber - Traslado reunión,-15078.0
+2025-09-16 08:40:00,Café Altura - Coffee meeting,-14035.0
+2025-09-16 09:57:00,"Pago factura F-9361 - León,",584722.0
+2025-09-16 17:39:00,Comisión transferencia internacional,-20395.0
+2025-09-17 11:26:00,GitHub Team - Suscripción,-24000.0
+2025-09-18 11:30:00,"Honorarios contador - Ayala, Auditores",-430701.0
+2025-09-18 11:48:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-09-18 13:49:00,Enel - Cuenta de luz oficina,-115332.0
+2025-09-18 14:00:00,Restaurante Proyectos - Reunión cliente,-45893.0
+2025-09-18 14:33:00,Remuneración mensual - Mariano De La Fuente-Morales Cartes,-1389813.0
+2025-09-18 18:03:00,Uber Eats - Almuerzo equipo,-80014.0
+2025-09-19 10:48:00,Uber - Traslado reunión,-17480.0
+2025-09-19 11:31:00,Uber Eats - Almuerzo equipo,-38801.0
+2025-09-19 11:47:00,Uber Eats - Almuerzo equipo,-49836.0
+2025-09-19 14:43:00,Uber - Traslado reunión,-12113.0
+2025-09-19 17:06:00,Stripe Payout - Customer Subscription,1691342.0
+2025-09-19 18:24:00,Cabify - Traslado aeropuerto,-16272.0
+2025-09-19 19:26:00,Uber Eats - Almuerzo equipo,-81085.0
+2025-09-21 15:36:00,Reembolso cliente - Edith,278416.0
+2025-09-22 15:45:00,Transferencia saliente - Pago proveedor desconocido,-3200000
+2025-09-22 17:38:00,LinkedIn Ads - Lead generation,-195638.0
+2025-09-23 09:34:00,Remuneración mensual - René Alex Bustamante Rosas,-1877916.0
+2025-09-23 10:51:00,Google Ads - Campaña Black Friday,-228265.0
+2025-09-23 13:04:00,Pago factura F-2838 - Navarro,1151324.0
+2025-09-23 19:05:00,Uber - Traslado reunión,-15172.0
+2025-09-24 15:48:00,Movistar - Internet fibra empresarial,-55000.0
+2025-09-24 17:20:00,Slack - Plan Pro,-32000.0
+2025-09-24 17:23:00,Transferencia recibida - Despacho SpA,2504987.0
+2025-09-24 19:54:00,Stripe Payout - Customer Subscription,2387668.0
+2025-09-24 20:22:00,Uber Eats - Almuerzo equipo,-52650.0
+2025-09-25 09:46:00,LATAM Airlines - Vuelo Santiago-Ciudad de México,-304143.0
+2025-09-27 09:41:00,Café Altura - Coffee meeting,-12800.0
+2025-09-27 11:48:00,Transferencia recibida - Ángela SpA,1616870.0
+2025-09-27 18:38:00,F29 - Pago IVA mensual SII,-772962.0
+2025-09-28 13:05:00,Meta Ads - Facebook/Instagram,-357446.0
+2025-09-29 10:54:00,Stripe Payout - Customer Subscription,2174984.0
+2025-09-29 19:58:00,Figma - Plan Professional,-35000.0
+2025-09-30 14:24:00,Remuneración mensual - Lucy Anahí Mellado Molina,-2591392.0
+2025-10-01 11:02:00,Comisión transferencia internacional,-22668.0
+2025-10-01 17:41:00,Café Altura - Coffee meeting,-16488.0
+2025-10-01 19:29:00,Stripe Payout - Customer Subscription,2192241.0
+2025-10-02 20:25:00,Uber - Traslado reunión,-5038.0
+2025-10-02 20:57:00,Uber - Traslado reunión,-8490.0
+2025-10-03 14:07:00,Cabify - Traslado aeropuerto,-13332.0
+2025-10-03 16:58:00,Uber - Traslado reunión,-5629.0
+2025-10-03 18:34:00,Uber - Traslado reunión,-13974.0
+2025-10-03 19:06:00,Uber Eats - Almuerzo equipo,-50754.0
+2025-10-04 08:54:00,Transferencia recibida - Proyectos SpA,2824806.0
+2025-10-04 17:46:00,Café Altura - Coffee meeting,-10240.0
+2025-10-05 09:15:00,Uber Eats - Almuerzo equipo,-485000
+2025-10-05 11:09:00,Meta Ads - Facebook/Instagram,-293414.0
+2025-10-05 14:39:00,Café Altura - Coffee meeting,-18049.0
+2025-10-05 17:54:00,Movistar - Internet fibra empresarial,-55000.0
+2025-10-05 19:27:00,Stripe Payout - Customer Subscription,1614699.0
+2025-10-06 13:53:00,Arriendo oficina Las Condes,-850000.0
+2025-10-06 18:45:00,Remuneración mensual - Julián Eduardo Rodríguez Gallardo,-1932577.0
+2025-10-06 20:29:00,Notion Team - Plan anual prorrateado,-28000.0
+2025-10-07 11:17:00,Pago factura F-2025 - Proyectos,661744.0
+2025-10-08 12:07:00,Remuneración mensual - Emilio Zúñiga Barra,-1701097.0
+2025-10-08 12:41:00,Café Altura - Coffee meeting,-20657.0
+2025-10-08 16:43:00,Uber Eats - Almuerzo equipo,-32962.0
+2025-10-09 11:32:00,Mercado Pago - Cliente María,605414.0
+2025-10-10 14:58:00,Mercado Pago - Cliente Laboratorio,546296.0
+2025-10-11 11:29:00,Pago factura F-2867 - Brito,1752283.0
+2025-10-11 17:24:00,Pago factura F-7431 - Macarena,892779.0
+2025-10-11 19:18:00,Google Ads - Campaña Retargeting,-313957.0
+2025-10-12 08:31:00,Booking.com - Hotel viaje negocios,-238351.0
+2025-10-12 11:18:00,Cuota crédito BancoEstado - Capital de trabajo,-380000.0
+2025-10-13 16:32:00,Stripe Payout - Customer Subscription,1992778.0
+2025-10-14 09:47:00,GitHub Team - Suscripción,-24000.0
+2025-10-14 12:33:00,LATAM Airlines - Vuelo Santiago-Ciudad de México,-280503.0
+2025-10-14 14:01:00,Pago factura F-4232 - Despacho,406230.0
+2025-10-14 19:53:00,Vercel Pro - Hosting,-19000.0
+2025-10-15 12:49:00,Reembolso cliente - Club,98610.0
+2025-10-15 20:13:00,Mercado Pago - Cliente Laboratorio,342742.0
+2025-10-15 20:43:00,"Mercado Pago - Cliente Acuña,",708633.0
+2025-10-16 10:12:00,AWS - Cargo mensual cuenta data-pipeline,-408442.0
+2025-10-16 13:37:00,"Servicios legales - Estudio Flores,",-539177.0
+2025-10-20 08:36:00,Mercado Pago - Cliente Muñoz,260020.0
+2025-10-20 10:36:00,Remuneración mensual - Claudia Yessica Contreras Araya,-1821541.0
+2025-10-21 10:03:00,Uber Eats - Almuerzo equipo,-64871.0
+2025-10-21 12:40:00,LinkedIn Ads - Lead generation,-174169.0
+2025-10-21 17:04:00,Uber - Traslado reunión,-7755.0
+2025-10-22 09:08:00,Meta Ads - Facebook/Instagram,-375792.0
+2025-10-22 12:13:00,Uber - Traslado reunión,-15947.0
+2025-10-22 19:11:00,Copec - Combustible,-54982.0
+2025-10-23 13:54:00,Enel - Cuenta de luz oficina,-99916.0
+2025-10-23 18:59:00,Remuneración mensual - María Vega Inostroza,-2216803.0
+2025-10-24 11:33:00,Transferencia recibida - Mondaca SpA,1899622.0
+2025-10-24 13:17:00,F29 - Pago IVA mensual SII,-762192.0
+2025-10-24 19:28:00,Transferencia recibida - Jorquera SpA,2525465.0
+2025-10-24 20:06:00,"Restaurante Guerrero, - Reunión cliente",-96714.0
+2025-10-24 20:55:00,PC Factory - Compra insumos oficina,-84524.0
+2025-10-25 09:01:00,Uber - Traslado reunión,-17385.0
+2025-10-25 16:52:00,Slack - Plan Pro,-32000.0
+2025-10-25 18:43:00,Cabify - Traslado aeropuerto,-25488.0
+2025-10-25 20:55:00,"Restaurante Urzúa, - Reunión cliente",-63512.0
+2025-10-26 08:36:00,Google Ads - Campaña Retargeting,-412871.0
+2025-10-26 15:01:00,Uber Eats - Almuerzo equipo,-30974.0
+2025-10-26 16:38:00,Mercado Pago - Cliente Laboratorio,408022.0
+2025-10-26 20:14:00,Google Workspace - Suscripción,-45000.0
+2025-10-26 20:26:00,Stripe Payout - Customer Subscription,1229559.0
+2025-10-27 11:31:00,Aguas Andinas - Cuenta de agua,-31554.0
+2025-10-28 09:28:00,Figma - Plan Professional,-35000.0
+2025-10-28 14:44:00,Restaurante Sebastián - Reunión cliente,-155310.0
+2025-10-28 17:26:00,Uber - Traslado reunión,-6282.0
+2025-10-28 19:39:00,OpenAI API - Consumo mensual,-197153.0
+2025-10-29 08:11:00,PPM - Pago provisional mensual,-280408.0
+2025-10-29 12:05:00,Uber Eats - Almuerzo equipo,-77465.0
+2025-10-29 17:43:00,Comisión mantención cuenta corriente,-12500.0
+2025-10-29 20:05:00,Honorarios contador - Industrias Auditores,-424354.0
+2025-10-31 08:35:00,Comisión transferencia internacional,-11453.0
+2025-10-31 13:33:00,Copec - Combustible,-39915.0
+2025-10-31 14:12:00,Uber Eats - Almuerzo equipo,-25041.0
+2025-10-31 15:14:00,Pago factura F-7636 - Despacho,1296670.0
