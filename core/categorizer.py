@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Optional
 
 import pandas as pd
-from dotenv import load_dotenv
+from core.config import get_api_key
 
 import google.generativeai as genai
 
@@ -232,13 +232,7 @@ def categorize_transactions(
         df_out["category"] = pd.Series(dtype=str)
         return df_out
 
-    load_dotenv()
-    api_key = os.getenv("GOOGLE_API_KEY")
-    if not api_key:
-        raise RuntimeError(
-            "GOOGLE_API_KEY no encontrada. Configura el .env antes de categorizar."
-        )
-
+    api_key = get_api_key()
     genai.configure(api_key=api_key)
     model = genai.GenerativeModel(MODEL_NAME)
 

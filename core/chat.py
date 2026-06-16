@@ -12,15 +12,14 @@ Diseno:
 
 from __future__ import annotations
 
-import os
 import time
 from typing import Optional
 
 import pandas as pd
-from dotenv import load_dotenv
 
 import google.generativeai as genai
 
+from core.config import get_api_key
 from core.metrics import (
     compute_summary_metrics,
     top_expense_categories,
@@ -126,6 +125,7 @@ Reglas de tu respuesta:
 6. NO uses bullets/listas excepto si la pregunta pide explicitamente comparar varios elementos.
 7. NO repitas el contexto entero. Responde directo a la pregunta.
 8. NO uses jerga tecnica de finanzas sin explicarla. El usuario es fundador de PYME, no analista de Wall Street.
+9. NO saludes ni digas "Hola". Ve directo a la respuesta.
 """
 
 
@@ -163,10 +163,7 @@ def _build_prompt(context: str, history: list[dict], question: str) -> str:
 
 def _call_gemini(prompt: str) -> str:
     """Llama a Gemini con retry simple."""
-    load_dotenv()
-    api_key = os.getenv("GOOGLE_API_KEY")
-    if not api_key:
-        raise RuntimeError("GOOGLE_API_KEY no encontrada en .env")
+    api_key = get_api_key()
 
     genai.configure(api_key=api_key)
     model = genai.GenerativeModel(MODEL_NAME)
