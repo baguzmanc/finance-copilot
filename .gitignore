@@ -23,7 +23,7 @@ ENV/
 .DS_Store
 
 # Streamlit
-.streamlit/
+
 
 # Jupyter
 .ipynb_checkpoints/
